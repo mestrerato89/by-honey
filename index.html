@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>By Honey | Moda Feminina Premium & Jeans Exclusivos</title>
+    <meta name="description" content="Eleve seu estilo com By Honey. Jeans premium, conjuntos sofisticados e a doçura do luxo em cada detalhe. Entrega para todo o Brasil." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    
+    <!-- Scripts for Tailwind if needed (using utility classes in JSX) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: '#D4AF37',
+              honey: '#F4C430',
+              amber: '#FFBF00',
+              cream: '#FDFBF7',
+              'brown-dark': '#2D241E',
+              'brown-light': '#5C4033',
+            },
+            fontFamily: {
+              primary: ['Outfit', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            boxShadow: {
+              'soft': '0 10px 30px rgba(45, 36, 30, 0.05)',
+              'gold': '0 10px 30px rgba(212, 175, 55, 0.15)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
